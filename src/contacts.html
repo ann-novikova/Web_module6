@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacts</title>
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="row vh-100">
+    <div class="col-2 bg-dark text-white d-flex flex-column">
+        <nav class="nav flex-column">
+            <a class="nav-link d-flex align-items-center text-white" href="#">
+                <img src="\img\1671191542_grizly-club-p-trafaret-bukv-pustie-40.jpg" alt="Logo" width="30" height="24"
+                     class="d-inline-block align-text-top">
+                <h3 class="m-0">Меню</h3>
+            </a>
+            <hr>
+            <ul class="nav nav-pills flex-column">
+                <li class="nav-item">
+                    <a class="nav-link active text-white" aria-current="page" href="#">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Категории</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Заказы</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" href="#">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="fixed-bottom p-4">
+            <div class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
+                   aria-expanded="false">Пользователь</a>
+                <ul class="dropdown-menu bg-secondary">
+                    <li><a class="dropdown-item" href="#">Профиль</a></li>
+                    <li><a class="dropdown-item" href="#">Выход</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="col-10">
+        <div>
+            <div class="mx-auto p-2" style="width: 200px; margin-top: 10vh">
+                <h2>Контакты</h2>
+            </div>
+            <div class="row mt-5">
+                <div class="col-1"></div>
+                <div class="col-4">
+                    <div class="card p-3" style="width: 25rem;">
+                        <form>
+                            <div class="mb-3">
+                                <label>Имя</label>
+                                <input type="text" class="form-control mt-2">
+                            </div>
+                            <div class="mb-2">
+                                <label>Почта</label></div>
+                            <div class="input-group mb-3">
+                                <span class="input-group-text" id="basic-addon1">@</span>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label>Сообщение</label>
+                                <textarea class="form-control mt-2" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-1"></div>
+                <div class="col-4">
+                    <h3>Наши контакты</h3>
+                    <p>Мы всегда рады общению с вами!
+
+                    По любым вопросам, предложениям или для получения консультации, свяжитесь с нами удобным для вас
+                    способом:
+                    <li>Телефон: +7 (XXX) XXX-XX-XX</li>
+                    <li>Email: info@example.com</li>
+                    <li>Адрес: [Ваш юридический адрес]</li></p>
+
+                    Мы ответим вам в кратчайшие сроки! Будем рады сотрудничеству!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
