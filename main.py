@@ -2,27 +2,29 @@ import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 # Для начала определим настройки запуска
-hostName = "localhost" # Адрес для доступа по сети
-serverPort = 8080 # Порт для доступа по сети
+hostName = "localhost"  # Адрес для доступа по сети
+serverPort = 8080  # Порт для доступа по сети
 
 base_dir = os.path.dirname(__file__)
 contact_path = base_dir + "/src/contacts.html"
 
+
 class MyServer(BaseHTTPRequestHandler):
     """
-        Специальный класс, который отвечает за
-        обработку входящих запросов от клиентов
+    Специальный класс, который отвечает за
+    обработку входящих запросов от клиентов
     """
 
-    def do_GET(self):
-        """ Метод для обработки входящих GET-запросов """
-        self.send_response(200) # Отправка кода ответа
-        self.send_header("Content-type", "text/html") # Отправка типа данных, который будет передаваться
-        self.end_headers() # Завершение формирования заголовков ответа
+    def do_GET(self) -> None:
+        """Метод для обработки входящих GET-запросов"""
+        self.send_response(200)  # Отправка кода ответа
+        self.send_header("Content-type", "text/html")  # Отправка типа данных, который будет передаваться
+        self.end_headers()  # Завершение формирования заголовков ответа
         with open(contact_path, "r", encoding="utf-8") as file:
             html_content = file.read()
 
         self.wfile.write(bytes(html_content, "utf-8"))
+
 
 if __name__ == "__main__":
     # Инициализация веб-сервера, который будет по заданным параметрах в сети
